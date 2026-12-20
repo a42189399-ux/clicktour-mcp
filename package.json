@@ -1,5 +1,6 @@
 {
   "name": "clicktour-mcp",
+  "mcpName": "io.github.a42189399-ux/clicktour-mcp",
   "version": "0.1.0",
   "description": "Zero-cost Playwright + MCP CLI that turns any web app URL and short YAML flow into a self-contained, watermark-free clickable HTML product demo.",
   "license": "MIT",
@@ -28,7 +29,8 @@
   ],
   "scripts": {
     "test": "node tests/run-all.mjs",
-    "build:demo": "node scripts/build-showcase.mjs"
+    "build:demo": "node scripts/build-showcase.mjs",
+    "build:mcpb": "node scripts/build-mcpb.mjs"
   },
   "keywords": [
     "mcp",

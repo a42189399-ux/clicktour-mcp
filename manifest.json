@@ -1,0 +1,50 @@
+{
+  "manifest_version": "0.3",
+  "name": "clicktour-mcp",
+  "display_name": "ClickTour MCP",
+  "version": "0.1.0",
+  "description": "Generate self-contained, watermark-free clickable HTML product demos from any URL via Playwright.",
+  "author": {
+    "name": "a42189399-ux",
+    "url": "https://github.com/a42189399-ux"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/a42189399-ux/clicktour-mcp.git"
+  },
+  "homepage": "https://a42189399-ux.github.io/clicktour-mcp/",
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "bin/clicktour-mcp.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/bin/clicktour-mcp.mjs",
+        "--mcp"
+      ]
+    }
+  },
+  "tools": [
+    {
+      "name": "inspect_page",
+      "description": "Inspect a web page headlessly and return visible interactive selectors with viewport coordinates."
+    },
+    {
+      "name": "validate_tour",
+      "description": "Validate a tour YAML or JSON specification without launching a browser."
+    },
+    {
+      "name": "build_tour",
+      "description": "Capture a web app with Playwright and compile a single-file clickable HTML product demo."
+    },
+    {
+      "name": "list_themes",
+      "description": "List built-in MIT themes and optional external --theme-pack themes."
+    },
+    {
+      "name": "scaffold_embed",
+      "description": "Generate a responsive iframe embed snippet with postMessage auto-resize."
+    }
+  ]
+}

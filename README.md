@@ -40,6 +40,12 @@ node bin/clicktour-mcp.mjs embed ./demo.html --title "Product Walkthrough"
 
 ## MCP Server Configuration
 
+### One-Click MCP Bundle (`.mcpb`)
+
+Download the pre-packaged, self-contained `clicktour-mcp-0.1.0.mcpb` bundle (all Node dependencies included, SHA-256 verified) directly from **[GitHub Releases](https://github.com/a42189399-ux/clicktour-mcp/releases/latest)** and install it in MCP clients that support `.mcpb` bundles.
+
+### Manual stdio Configuration
+
 Add to Claude Code, Cursor (`~/.cursor/mcp.json`), or any stdio MCP client:
 
 ```json

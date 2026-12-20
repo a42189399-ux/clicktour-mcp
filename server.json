@@ -1,7 +1,9 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.a42189399-ux/clicktour-mcp",
-  "description": "Turn any web app URL and short YAML flow into a self-contained, watermark-free clickable HTML product demo via Playwright.",
+  "title": "ClickTour MCP",
+  "description": "Generate self-contained, watermark-free clickable HTML product demos from any URL via Playwright.",
+  "websiteUrl": "https://a42189399-ux.github.io/clicktour-mcp/",
   "version": "0.1.0",
   "repository": {
     "url": "https://github.com/a42189399-ux/clicktour-mcp",
@@ -9,19 +11,12 @@
   },
   "packages": [
     {
-      "registryType": "npm",
-      "identifier": "clicktour-mcp",
-      "version": "0.1.0",
+      "registryType": "mcpb",
+      "identifier": "https://github.com/a42189399-ux/clicktour-mcp/releases/download/v0.1.0/clicktour-mcp-0.1.0.mcpb",
+      "fileSha256": "080b0c2abf92d23b2cb6ce68ff21b7be234771503f44ddf8ca481500e5765c42",
       "transport": {
         "type": "stdio"
-      },
-      "packageArguments": [
-        {
-          "type": "positional",
-          "value": "--mcp",
-          "isRequired": true
-        }
-      ]
+      }
     }
   ]
 }
