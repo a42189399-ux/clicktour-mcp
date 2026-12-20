@@ -1,0 +1,54 @@
+{
+  "name": "clicktour-mcp",
+  "version": "0.1.0",
+  "description": "Zero-cost Playwright + MCP CLI that turns any web app URL and short YAML flow into a self-contained, watermark-free clickable HTML product demo.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/a42189399-ux/clicktour-mcp.git"
+  },
+  "homepage": "https://a42189399-ux.github.io/clicktour-mcp/",
+  "bugs": {
+    "url": "https://github.com/a42189399-ux/clicktour-mcp/issues"
+  },
+  "bin": {
+    "clicktour-mcp": "./bin/clicktour-mcp.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node tests/run-all.mjs",
+    "build:demo": "node scripts/build-showcase.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "playwright",
+    "product-demo",
+    "interactive-demo",
+    "product-tour",
+    "claude-code",
+    "cursor",
+    "cli",
+    "html"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "playwright-core": "^1.50.0",
+    "yaml": "^2.7.0",
+    "zod": "^3.24.0"
+  }
+}
