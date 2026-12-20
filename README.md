@@ -1,5 +1,7 @@
 # clicktour-mcp
 
+[![a42189399-ux/clicktour-mcp MCP server](https://glama.ai/mcp/servers/a42189399-ux/clicktour-mcp/badges/score.svg)](https://glama.ai/mcp/servers/a42189399-ux/clicktour-mcp)
+
 **[Live Interactive Demo](https://a42189399-ux.github.io/clicktour-mcp/)** · **[Standalone HTML Demo](https://a42189399-ux.github.io/clicktour-mcp/demo-free.html)** · **[Pro Pack ($19 one-time)](https://whop.com/clicktour/clicktour-pro-12-director-themes-teaser-kit/)**
 
 Turn any local or live web app URL and a short YAML flow into a **single, zero-dependency, watermark-free clickable HTML product demo** — directly from your terminal or AI coding agent (Claude Code, Cursor, Codex, OpenClaw).
@@ -68,6 +70,13 @@ Add to Claude Code, Cursor (`~/.cursor/mcp.json`), or any stdio MCP client:
 | `build_tour` | Run Playwright capture and emit standalone clickable `demo.html` |
 | `list_themes` | List free built-in themes and any external `--theme-pack` themes |
 | `scaffold_embed` | Output responsive `<iframe>` snippet with auto-resize listener |
+
+## Try it on Glama
+
+Before installing, you can explore the **[clicktour-mcp listing on Glama](https://glama.ai/mcp/servers/a42189399-ux/clicktour-mcp)** to:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## ClickTour Pro Pack ($19 one-time)
 
